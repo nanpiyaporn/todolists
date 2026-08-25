@@ -1,12 +1,12 @@
 {
-  "projectId": "gen-lang-client-0016923558",
-  "appId": "1:515281018848:web:cc7f4a3ca83a012a849585",
-  "apiKey": "AIzaSyD9lRD9djSQWKDbCR_12Qo7puGWZVXVYe0",
-  "authDomain": "gen-lang-client-0016923558.firebaseapp.com",
-  "firestoreDatabaseId": "ai-studio-7c72cf0a-3171-443c-9127-1180ca0889c0",
-  "storageBucket": "gen-lang-client-0016923558.firebasestorage.app",
-  "messagingSenderId": "515281018848",
+  "projectId": "VITE_FIREBASE_PROJECT_ID",
+  "appId": "VITE_FIREBASE_APP_ID",
+  "apiKey": "VITE_FIREBASE_API_KEY",
+  "authDomain": "VITE_FIREBASE_AUTH_DOMAIN",
+  "firestoreDatabaseId": "VITE_FIREBASE_FIRESTORE_DATABASE_ID",
+  "storageBucket": "VITE_FIREBASE_STORAGE_BUCKET",
+  "messagingSenderId": "E_FIREBASE_MESSAGING_SENDER_ID",
   "measurementId": "",
-  "oAuthClientId": "515281018848-bgqa1npb873gtb7jpcdhoug8le0ku7ls.apps.googleusercontent.com",
+  "oAuthClientId": "VITE_FIREBASE_OAUTH_CLIENT_ID",
   "recaptchaSiteKey": ""
 }
