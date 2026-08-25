@@ -1,0 +1,6 @@
+{
+  "name": "Cloud Tasks",
+  "description": "Real-time to-do list application with Google Sign-In and Firestore synchronization across devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
